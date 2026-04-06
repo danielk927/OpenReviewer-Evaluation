@@ -35,7 +35,13 @@ The script then compares the normalized reviewer scores with OpenReviewer scores
 
 Note: On the OpenReviewer GitHub, it mentions that its training data consisted of ICML and NeurIPS from 2022-2025. I pulled papers specifically only from NeurIPS, ICML and ICLR 2025, which might have some overlap with the training data. However, the OpenReviewer paper was published in Dec 2024 with its latest update in March 2025, so there should be minimal overlap in the papers it was trained on, assuming no further training was done after its publishing. 
 
+Another note: Only 116 papers were actually evaluated, as 4 of the papers made OpenReviewer crash and bug out for unknown reasons.
+
 # Results
+<img width="1720" height="902" alt="charts" src="https://github.com/user-attachments/assets/1a94d981-58a0-4367-990e-ce4138648086" />
+<img width="2697" height="914" alt="scatter_plot" src="https://github.com/user-attachments/assets/c0ca08e6-9df3-4ea0-be0e-8c5be6a401e7" />
+
+
 There are 3 key findings about the OpenReviewer:
 
 1)⁠ ⁠OpenReviewer systematically underrates high-quality papers and overrates low-quality ones.
